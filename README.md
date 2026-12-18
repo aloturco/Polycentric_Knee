@@ -1,4 +1,4 @@
-# Biomecánica Computacional — UdeA 2025-2 / Computational Biomechanics
+# Biomecánica Computacional — UdeA 2026-2 / Computational Biomechanics
 
 **ES** · Dos proyectos de prótesis de miembro inferior, Universidad de Antioquia (Bioingeniería).
 **EN** · Two lower-limb prosthesis projects, Universidad de Antioquia (Bioengineering).
